@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "module": "commonjs",
+    "baseUrl": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "types": [
+      "node",
+      "aria-query",
+      "babel__template",
+      "istanbul-lib-coverage",
+      "istanbul-lib-report",
+      "istanbul-reports"
+    ]
+  },
+  "include": ["src/**/*"]
+}
